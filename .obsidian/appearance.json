@@ -1,5 +1,6 @@
 {
   "accentColor": "#8c00ff",
   "theme": "obsidian",
-  "textFontFamily": "Excalifont"
+  "textFontFamily": "Excalifont",
+  "showRibbon": true
 }

@@ -135,3 +135,140 @@ Just as she felt the vines touch her she felt herself snap back to her body and 
 Silvia travelled through the foggy city before taking the leaf up, finally when she awoke on the top floor she turned and saw the chained dragon slowly open its eyes. 
 
 "You returned!" He said weakly.
+
+#### Chapter 10: Red Solstice
+
+
+Silvia stood in front of the majestic golden dragon with admiration and finally responded. "Of course, why wouldn't I come!"
+
+Anima blinked his massive eyes and finally spoke, "What if it you wish to know in return for helping you child?"
+
+Silvia was taken aback, she didn't think that she would get rewarded for it!
+
+"What is Sacrarium, I know its the shard with the patterns, but what do the patterns mean?"
+
+Anima looked at the girl in front of him and chuckled, "It's but a small price to pay, The Sacrarium is my blood. It holds my authority. Furthermore, the shapes you describe are the tessalte."
+
+Silvia still confused continued, "What is the tessalte?"
+
+Anima simply closed his eyes and said, "One question was the promise, now you must help me."
+
+Though Silvia wanted to help she didn't want to die or her mum to die and she remembered Aequor warning her, *Do not open your Sacrarium to him.*
+
+"How do I help you?" The little girl asked, conflicted.
+
+"Open your heart to me child, give me your Sacrarium, and when I am free I will return it do you." The big dragon said.
+
+*Aequor warned me, but he hurt Anima....I can't trust him...* Silvia though before finally asking, "How?"
+
+The massive dragon opened its eyes again, this time they were filled with a glint that was most akin to hope.
+"All you have to do is let me in when I try to enter."
+
+The second the words left his mouth, Silvia felt a massive pressure inside her. 
+It was boiling from inside burning, She tried to picture the shard. 
+
+She was in a black void with a tiny golden shard containing everyone in it. The shard was faintly glowing when a brilliant bright flash blinded Silvia. It felt like someone was knocking spiritually.
+
+*Anima* She though.
+
+As she thought about it a door formed in front of her. Slowly she pulled it open. 
+As the door cracked open she felt the pressure pop and she felt herself flying backwards and falling unconscious, the last thing she heard was a chain snapping before a irritated growl, "Why so little."
+
+---
+
+Silvia awoke to Lev shaking her happily.
+
+"It's my birthday now, It's the Silver Solstice!" 
+
+Silvia was groggy but as the room came into focus she saw the elves behind Lev and finally decided to keep her mouth shut. 
+
+"I need to show you something" Lev said before grabbing the girl and practically dragging her out of the room. 
+
+
+As they walked Silvia saw all the elves rushing around with twigs and carrying things. Slowly they escaped without notice which was a miracle considering most were looking for the chosen girl. 
+
+When they got out of the village Lev instantly pinned Silvia against the tree and asked "What happened with Lord Anima? Did you manage to free him?" 
+
+Silvia trying to recall answered. "I don't know..." she replied.
+
+The more Silvia waited the more agitated she saw Lev get, before he finally asked. "So killing someone with this Sacrarium like the shard thingy. It would help lord Anima right?"
+
+Silvia still feeling pressured by Lev agreed.
+
+The second she agreed Lev used her other hand to grab her throat and slammed her into the ground.
+
+Silvia's breath left her in a whoosh as she was stunned. She tried to take a deep breath in but was unable to reach it. This however was not the first time she experienced such a situation. 
+
+She reached inside within her and... And... There was no shard, not even the little fragment left. 
+As she realized tears filled her eyes and she clawed at the hands again. Once more out of options.
+
+She bucked desperately trying to get the shorter boy off. She looked up and saw Lev, With a sad look and determined eyes. 
+"I'm sorry" he whispered. 
+
+Feeling herself fading Silvia reached around the forest floor trying to find something she could use. Twigs...Pebbles... Finally her hand landed on a solid smooth rock.
+
+She grabbed it and with her remaining force slammed it into Lev's head.
+
+Crack. 
+
+The crunch was sickening as Silvia saw him collapse, but unable to pay attention to him she gulped in mouthful's of air before reducing to coughing fits.
+
+She looked over and saw Lev with blood pouring from his head.
+
+*I killed him?* She thought.
+
+Silvia ran back to the village at full speed and as she approached she saw three elves approach her slowly and ask her what happened
+
+Silvia did not answer rather the elves to her to the clearing.
+It was a wide clearing with a massive rock in the middle and children all chained to the main rock. all piled on top of eachother. On top of the rock was Serena holding Aurora's hands.
+
+Silvia was about to yell out to Serena when a darkness settled over the day. Silvia looked up to see a massive circle block the sun. 
+
+"The solstice has begun." Serena announced. "Ever solstice we get to getter and celebrate that our children can have the gift of life granted by our lord Anima. "
+
+
+"Today however, Anima has sent his chosen to give the agency and the method to free our lordship." Serena continued to a massive cheer
+
+"So today we will be sacrificing Aurora... So that one day Anima' might breath again." 
+
+*Sacrifice....Sacrifice....Sacrifice....* The words rebounded in Silvia's head.
+
+
+Just as the circle fully covered the run All the children acting like crazy animas suddenly stopped the all looked at each other and started crying together. 
+
+Silvia unable to take it anymore yelled, "NO! That is not what Anima would want."
+But her shout was drowned out.
+
+But as she watched helpless, Serena took a ritual dagger and Slit Aurora's throat.
+
+"NO!!!!" Silvia screamed in a devastated voice, Slowly as everyone watched the head rolled from the rock down to the chained forsaken who backed away from the head. 
+
+Within herself Silvia felt a massive piece of Sacrarium flood her system as it returned from the girl. 
+
+Silvia felt bile rise in her mouth. Before she could vomit a single though crossed her mind. "Kill them all."
+
+*Kill them all* 
+
+*Kill them all* 
+
+*Kill them all* 
+
+*Kill them all* 
+
+Slowly Silvia started waking towards to the rock. As she walked th grass behind eac food was burned but her not her clothing seemed effective
+
+Just as she was about to kneel to her head. She heard a command, it came from Anima. 
+Kill them all...
+
+Silvia felt her body overflowing with gold as at the ends of her hand it condensed to a spear and the rest of the gold formed armor and wings. 
+
+Before she could think Silvia killed Serena. 
+
+Slowly as the elves watched Serena's head rolled on the floor before ending next to Aurora's
+
+All hell broke lose as every elf screamed and tried to run, that was pointless as the eight year old ruthlessly hunted and killed each and every elf. 
+
+However within Silvia she was horrified at what she was doing, constantly fighting a battle against Anima for control over her body. As she watched she stabbed a spear into a boy before stabbing it into his mother.
+
+This continued for over 627 people. 
+Finally, Siliva was left ina battle feild with no people and 
